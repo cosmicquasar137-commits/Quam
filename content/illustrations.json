@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "id": "illus-2026-07-20-boceto-heroina",
+      "title": "Boceto de la heroína",
+      "date": "2026-07-20",
+      "src": "images/illustrations/2026-07-20-boceto-heroina.svg",
+      "description": "Primeros trazos para redefinir la silueta de la protagonista antes del episodio 2.",
+      "tags": ["boceto", "personaje"]
+    },
+    {
+      "id": "illus-2026-07-10-estudio-color",
+      "title": "Estudio de color",
+      "date": "2026-07-10",
+      "src": "images/illustrations/2026-07-10-estudio-color.svg",
+      "description": "Pruebas de paleta para las escenas nocturnas de La Grieta.",
+      "tags": ["color", "proceso"]
+    },
+    {
+      "id": "illus-2026-06-28-personaje-secundario",
+      "title": "Personaje secundario",
+      "date": "2026-06-28",
+      "src": "images/illustrations/2026-06-28-personaje-secundario.svg",
+      "description": "Diseño inicial de vestuario para un personaje que aparecerá pronto.",
+      "tags": ["diseño", "personaje"]
+    },
+    {
+      "id": "illus-2026-06-15-fondo-ciudad",
+      "title": "Fondo de ciudad",
+      "date": "2026-06-15",
+      "src": "images/illustrations/2026-06-15-fondo-ciudad.svg",
+      "description": "Ambientación urbana usada como base para varios paneles del episodio 1.",
+      "tags": ["fondo", "ambientación"]
+    },
+    {
+      "id": "illus-2026-05-30-expresiones",
+      "title": "Hoja de expresiones",
+      "date": "2026-05-30",
+      "src": "images/illustrations/2026-05-30-expresiones.svg",
+      "description": "Estudio de gestos y expresiones faciales para mantener consistencia entre viñetas.",
+      "tags": ["estudio", "personaje"]
+    }
+  ]
+}

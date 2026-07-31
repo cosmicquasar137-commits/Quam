@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200">
+<rect width="900" height="1200" fill="#E7E1F7"/>
+<path d="M121,1017 Q263,841 261,804" stroke="#3A3350" stroke-width="3.1" fill="none" opacity="0.19" stroke-linecap="round"/>
+<path d="M84,34 Q266,-14 407,-373" stroke="#3A3350" stroke-width="2.6" fill="none" opacity="0.18" stroke-linecap="round"/>
+<path d="M206,1134 Q423,796 166,826" stroke="#3A3350" stroke-width="3.8" fill="none" opacity="0.13" stroke-linecap="round"/>
+<path d="M195,507 Q-59,306 -93,303" stroke="#3A3350" stroke-width="2.1" fill="none" opacity="0.11" stroke-linecap="round"/>
+<path d="M197,552 Q83,207 266,248" stroke="#3A3350" stroke-width="3.1" fill="none" opacity="0.11" stroke-linecap="round"/>
+<path d="M893,1032 Q689,911 808,1064" stroke="#3A3350" stroke-width="3.8" fill="none" opacity="0.14" stroke-linecap="round"/>
+<path d="M747,804 Q641,867 847,1117" stroke="#3A3350" stroke-width="2.8" fill="none" opacity="0.16" stroke-linecap="round"/>
+<path d="M31,291 Q192,230 15,265" stroke="#3A3350" stroke-width="3.3" fill="none" opacity="0.17" stroke-linecap="round"/>
+<path d="M337,527 Q342,727 353,650" stroke="#3A3350" stroke-width="2.7" fill="none" opacity="0.08" stroke-linecap="round"/>
+<path d="M39,844 Q300,911 243,674" stroke="#3A3350" stroke-width="2.8" fill="none" opacity="0.22" stroke-linecap="round"/>
+<path d="M693,648 Q888,455 895,780" stroke="#3A3350" stroke-width="2.9" fill="none" opacity="0.14" stroke-linecap="round"/>
+<path d="M242,658 Q489,302 642,532" stroke="#3A3350" stroke-width="3.7" fill="none" opacity="0.18" stroke-linecap="round"/>
+<path d="M728,622 Q761,569 522,836" stroke="#3A3350" stroke-width="2.9" fill="none" opacity="0.11" stroke-linecap="round"/>
+<path d="M454,582 Q377,471 398,560" stroke="#3A3350" stroke-width="3.0" fill="none" opacity="0.14" stroke-linecap="round"/>
+<path d="M25,276 Q-149,336 46,551" stroke="#3A3350" stroke-width="3.5" fill="none" opacity="0.19" stroke-linecap="round"/>
+<path d="M230,1010 Q323,710 62,361" stroke="#3A3350" stroke-width="3.4" fill="none" opacity="0.11" stroke-linecap="round"/>
+<path d="M99,750 Q15,440 -169,460" stroke="#3A3350" stroke-width="1.9" fill="none" opacity="0.12" stroke-linecap="round"/>
+<path d="M640,546 Q544,527 287,445" stroke="#3A3350" stroke-width="2.6" fill="none" opacity="0.11" stroke-linecap="round"/>
+<path d="M98,1080 Q103,870 160,1099" stroke="#3A3350" stroke-width="1.6" fill="none" opacity="0.08" stroke-linecap="round"/>
+<path d="M132,863 Q-52,1010 45,1042" stroke="#3A3350" stroke-width="2.1" fill="none" opacity="0.22" stroke-linecap="round"/>
+<path d="M718,620 Q569,727 512,781" stroke="#3A3350" stroke-width="2.3" fill="none" opacity="0.17" stroke-linecap="round"/>
+<path d="M53,358 Q306,629 201,887" stroke="#3A3350" stroke-width="2.3" fill="none" opacity="0.21" stroke-linecap="round"/>
+<circle cx="450.0" cy="504.0" r="144.0" fill="none" stroke="#3A3350" stroke-width="4" opacity="0.85"/>
+<text x="450.0" y="840.0" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="600" font-size="63.00000000000001" fill="#3A3350">Episodio 1</text>
+<text x="450.0" y="936.0" text-anchor="middle" font-family="Manrope, sans-serif" font-size="28.8" fill="#3A3350" opacity="0.6">El Comienzo</text>
+</svg>

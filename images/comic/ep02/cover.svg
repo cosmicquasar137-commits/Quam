@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200">
+<rect width="900" height="1200" fill="#FBE2E9"/>
+<path d="M860,1137 Q621,839 802,1008" stroke="#3A3350" stroke-width="3.2" fill="none" opacity="0.12" stroke-linecap="round"/>
+<path d="M545,728 Q589,482 552,406" stroke="#3A3350" stroke-width="3.3" fill="none" opacity="0.22" stroke-linecap="round"/>
+<path d="M854,653 Q825,486 574,146" stroke="#3A3350" stroke-width="2.7" fill="none" opacity="0.12" stroke-linecap="round"/>
+<path d="M342,1070 Q356,1114 213,771" stroke="#3A3350" stroke-width="2.3" fill="none" opacity="0.10" stroke-linecap="round"/>
+<path d="M459,1198 Q553,969 766,1183" stroke="#3A3350" stroke-width="3.3" fill="none" opacity="0.21" stroke-linecap="round"/>
+<path d="M687,948 Q608,1294 857,1050" stroke="#3A3350" stroke-width="3.4" fill="none" opacity="0.18" stroke-linecap="round"/>
+<path d="M415,636 Q410,942 410,1181" stroke="#3A3350" stroke-width="2.4" fill="none" opacity="0.20" stroke-linecap="round"/>
+<path d="M810,553 Q846,856 967,846" stroke="#3A3350" stroke-width="2.1" fill="none" opacity="0.13" stroke-linecap="round"/>
+<path d="M630,199 Q850,32 1072,-105" stroke="#3A3350" stroke-width="3.9" fill="none" opacity="0.18" stroke-linecap="round"/>
+<path d="M454,621 Q536,685 434,474" stroke="#3A3350" stroke-width="2.8" fill="none" opacity="0.21" stroke-linecap="round"/>
+<path d="M561,90 Q734,253 954,31" stroke="#3A3350" stroke-width="3.4" fill="none" opacity="0.09" stroke-linecap="round"/>
+<path d="M588,328 Q440,598 227,614" stroke="#3A3350" stroke-width="3.6" fill="none" opacity="0.11" stroke-linecap="round"/>
+<path d="M189,1057 Q148,1213 -105,1114" stroke="#3A3350" stroke-width="1.9" fill="none" opacity="0.17" stroke-linecap="round"/>
+<path d="M75,1145 Q-182,1311 -440,1135" stroke="#3A3350" stroke-width="3.5" fill="none" opacity="0.10" stroke-linecap="round"/>
+<path d="M165,830 Q104,501 368,250" stroke="#3A3350" stroke-width="1.6" fill="none" opacity="0.13" stroke-linecap="round"/>
+<path d="M554,891 Q345,774 91,737" stroke="#3A3350" stroke-width="3.4" fill="none" opacity="0.18" stroke-linecap="round"/>
+<path d="M812,907 Q1008,1055 993,857" stroke="#3A3350" stroke-width="3.2" fill="none" opacity="0.12" stroke-linecap="round"/>
+<path d="M92,537 Q294,269 340,192" stroke="#3A3350" stroke-width="2.8" fill="none" opacity="0.10" stroke-linecap="round"/>
+<path d="M864,311 Q921,253 661,295" stroke="#3A3350" stroke-width="1.9" fill="none" opacity="0.09" stroke-linecap="round"/>
+<path d="M30,193 Q-188,291 -184,639" stroke="#3A3350" stroke-width="3.8" fill="none" opacity="0.22" stroke-linecap="round"/>
+<path d="M209,534 Q75,599 142,815" stroke="#3A3350" stroke-width="3.3" fill="none" opacity="0.12" stroke-linecap="round"/>
+<path d="M381,631 Q113,297 64,17" stroke="#3A3350" stroke-width="3.3" fill="none" opacity="0.11" stroke-linecap="round"/>
+<circle cx="450.0" cy="504.0" r="144.0" fill="none" stroke="#3A3350" stroke-width="4" opacity="0.85"/>
+<text x="450.0" y="840.0" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="600" font-size="63.00000000000001" fill="#3A3350">Episodio 2</text>
+<text x="450.0" y="936.0" text-anchor="middle" font-family="Manrope, sans-serif" font-size="28.8" fill="#3A3350" opacity="0.6">La Grieta</text>
+</svg>

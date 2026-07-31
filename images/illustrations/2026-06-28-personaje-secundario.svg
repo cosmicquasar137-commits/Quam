@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900">
+<rect width="900" height="900" fill="#DFF3EA"/>
+<path d="M133,554 Q-45,669 13,607" stroke="#3A3350" stroke-width="3.0" fill="none" opacity="0.16" stroke-linecap="round"/>
+<path d="M39,477 Q104,488 308,615" stroke="#3A3350" stroke-width="2.4" fill="none" opacity="0.11" stroke-linecap="round"/>
+<path d="M115,729 Q218,788 186,789" stroke="#3A3350" stroke-width="2.1" fill="none" opacity="0.15" stroke-linecap="round"/>
+<path d="M131,559 Q201,651 64,431" stroke="#3A3350" stroke-width="2.3" fill="none" opacity="0.18" stroke-linecap="round"/>
+<path d="M459,673 Q422,618 642,438" stroke="#3A3350" stroke-width="2.0" fill="none" opacity="0.16" stroke-linecap="round"/>
+<path d="M568,390 Q600,357 691,567" stroke="#3A3350" stroke-width="3.6" fill="none" opacity="0.17" stroke-linecap="round"/>
+<path d="M423,853 Q395,921 594,1020" stroke="#3A3350" stroke-width="2.5" fill="none" opacity="0.18" stroke-linecap="round"/>
+<path d="M540,823 Q607,842 863,857" stroke="#3A3350" stroke-width="2.5" fill="none" opacity="0.21" stroke-linecap="round"/>
+<path d="M850,155 Q619,348 825,286" stroke="#3A3350" stroke-width="2.1" fill="none" opacity="0.18" stroke-linecap="round"/>
+<path d="M846,192 Q818,280 667,234" stroke="#3A3350" stroke-width="1.9" fill="none" opacity="0.15" stroke-linecap="round"/>
+<path d="M207,73 Q147,-116 -59,-305" stroke="#3A3350" stroke-width="2.5" fill="none" opacity="0.12" stroke-linecap="round"/>
+<path d="M655,373 Q517,204 407,336" stroke="#3A3350" stroke-width="2.0" fill="none" opacity="0.15" stroke-linecap="round"/>
+<path d="M726,747 Q706,932 783,784" stroke="#3A3350" stroke-width="1.7" fill="none" opacity="0.10" stroke-linecap="round"/>
+<path d="M711,351 Q893,603 1120,586" stroke="#3A3350" stroke-width="1.5" fill="none" opacity="0.12" stroke-linecap="round"/>
+<path d="M197,584 Q306,812 417,1060" stroke="#3A3350" stroke-width="3.1" fill="none" opacity="0.15" stroke-linecap="round"/>
+<path d="M753,247 Q903,369 1102,132" stroke="#3A3350" stroke-width="2.0" fill="none" opacity="0.21" stroke-linecap="round"/>
+<path d="M128,406 Q183,396 388,642" stroke="#3A3350" stroke-width="2.4" fill="none" opacity="0.10" stroke-linecap="round"/>
+<path d="M823,408 Q687,213 422,258" stroke="#3A3350" stroke-width="2.2" fill="none" opacity="0.16" stroke-linecap="round"/>
+<path d="M832,436 Q1077,202 1216,340" stroke="#3A3350" stroke-width="3.9" fill="none" opacity="0.08" stroke-linecap="round"/>
+<path d="M456,501 Q509,485 386,703" stroke="#3A3350" stroke-width="3.7" fill="none" opacity="0.18" stroke-linecap="round"/>
+<path d="M863,498 Q636,603 423,738" stroke="#3A3350" stroke-width="3.1" fill="none" opacity="0.11" stroke-linecap="round"/>
+<path d="M137,61 Q-37,319 -184,526" stroke="#3A3350" stroke-width="1.8" fill="none" opacity="0.13" stroke-linecap="round"/>
+<circle cx="450.0" cy="378.0" r="144.0" fill="none" stroke="#3A3350" stroke-width="4" opacity="0.85"/>
+<text x="450.0" y="630.0" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="600" font-size="63.00000000000001" fill="#3A3350">Personaje</text>
+<text x="450.0" y="702.0" text-anchor="middle" font-family="Manrope, sans-serif" font-size="28.8" fill="#3A3350" opacity="0.6">Secundario</text>
+</svg>

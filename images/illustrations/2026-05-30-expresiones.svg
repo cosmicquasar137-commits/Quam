@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900">
+<rect width="900" height="900" fill="#FBE2E9"/>
+<path d="M864,785 Q989,638 898,753" stroke="#3A3350" stroke-width="3.5" fill="none" opacity="0.08" stroke-linecap="round"/>
+<path d="M150,806 Q-56,890 -148,968" stroke="#3A3350" stroke-width="3.7" fill="none" opacity="0.16" stroke-linecap="round"/>
+<path d="M352,290 Q418,359 369,341" stroke="#3A3350" stroke-width="2.8" fill="none" opacity="0.12" stroke-linecap="round"/>
+<path d="M162,512 Q-54,565 109,742" stroke="#3A3350" stroke-width="2.1" fill="none" opacity="0.14" stroke-linecap="round"/>
+<path d="M831,315 Q1096,153 1281,-95" stroke="#3A3350" stroke-width="3.2" fill="none" opacity="0.19" stroke-linecap="round"/>
+<path d="M493,569 Q716,837 543,850" stroke="#3A3350" stroke-width="1.6" fill="none" opacity="0.13" stroke-linecap="round"/>
+<path d="M131,144 Q198,-80 11,-345" stroke="#3A3350" stroke-width="3.5" fill="none" opacity="0.11" stroke-linecap="round"/>
+<path d="M65,559 Q183,629 208,648" stroke="#3A3350" stroke-width="3.3" fill="none" opacity="0.12" stroke-linecap="round"/>
+<path d="M758,624 Q952,835 1135,846" stroke="#3A3350" stroke-width="2.8" fill="none" opacity="0.18" stroke-linecap="round"/>
+<path d="M521,25 Q746,-137 738,-163" stroke="#3A3350" stroke-width="1.7" fill="none" opacity="0.16" stroke-linecap="round"/>
+<path d="M531,732 Q592,627 627,875" stroke="#3A3350" stroke-width="3.1" fill="none" opacity="0.20" stroke-linecap="round"/>
+<path d="M10,621 Q-146,439 -237,265" stroke="#3A3350" stroke-width="1.7" fill="none" opacity="0.11" stroke-linecap="round"/>
+<path d="M207,224 Q369,-1 207,-241" stroke="#3A3350" stroke-width="2.8" fill="none" opacity="0.11" stroke-linecap="round"/>
+<path d="M478,214 Q314,207 83,415" stroke="#3A3350" stroke-width="2.9" fill="none" opacity="0.14" stroke-linecap="round"/>
+<path d="M495,853 Q492,795 339,731" stroke="#3A3350" stroke-width="3.4" fill="none" opacity="0.17" stroke-linecap="round"/>
+<path d="M248,809 Q50,731 199,955" stroke="#3A3350" stroke-width="2.6" fill="none" opacity="0.08" stroke-linecap="round"/>
+<path d="M505,384 Q251,303 457,53" stroke="#3A3350" stroke-width="1.9" fill="none" opacity="0.10" stroke-linecap="round"/>
+<path d="M718,277 Q818,371 554,338" stroke="#3A3350" stroke-width="1.8" fill="none" opacity="0.19" stroke-linecap="round"/>
+<path d="M440,332 Q609,506 376,287" stroke="#3A3350" stroke-width="2.3" fill="none" opacity="0.12" stroke-linecap="round"/>
+<path d="M397,385 Q652,477 901,541" stroke="#3A3350" stroke-width="2.1" fill="none" opacity="0.16" stroke-linecap="round"/>
+<path d="M144,526 Q-49,758 -155,971" stroke="#3A3350" stroke-width="2.1" fill="none" opacity="0.11" stroke-linecap="round"/>
+<path d="M222,741 Q399,874 439,682" stroke="#3A3350" stroke-width="2.1" fill="none" opacity="0.08" stroke-linecap="round"/>
+<circle cx="450.0" cy="378.0" r="144.0" fill="none" stroke="#3A3350" stroke-width="4" opacity="0.85"/>
+<text x="450.0" y="630.0" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="600" font-size="63.00000000000001" fill="#3A3350">Hoja de</text>
+<text x="450.0" y="702.0" text-anchor="middle" font-family="Manrope, sans-serif" font-size="28.8" fill="#3A3350" opacity="0.6">Expresiones</text>
+</svg>

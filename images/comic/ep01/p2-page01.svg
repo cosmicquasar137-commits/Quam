@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200">
+<rect width="900" height="1200" fill="#FFFFFF"/>
+<path d="M148,828 Q221,813 68,1023" stroke="#3A3350" stroke-width="3.5" fill="none" opacity="0.15" stroke-linecap="round"/>
+<path d="M455,283 Q186,190 232,-120" stroke="#3A3350" stroke-width="3.5" fill="none" opacity="0.11" stroke-linecap="round"/>
+<path d="M209,51 Q478,223 681,306" stroke="#3A3350" stroke-width="1.6" fill="none" opacity="0.13" stroke-linecap="round"/>
+<path d="M448,139 Q692,44 505,273" stroke="#3A3350" stroke-width="1.8" fill="none" opacity="0.21" stroke-linecap="round"/>
+<path d="M408,662 Q323,651 154,318" stroke="#3A3350" stroke-width="3.7" fill="none" opacity="0.11" stroke-linecap="round"/>
+<path d="M702,250 Q955,534 1093,723" stroke="#3A3350" stroke-width="3.0" fill="none" opacity="0.18" stroke-linecap="round"/>
+<path d="M110,572 Q287,356 515,635" stroke="#3A3350" stroke-width="2.5" fill="none" opacity="0.13" stroke-linecap="round"/>
+<path d="M406,463 Q673,381 418,88" stroke="#3A3350" stroke-width="3.3" fill="none" opacity="0.22" stroke-linecap="round"/>
+<path d="M446,590 Q474,769 324,847" stroke="#3A3350" stroke-width="2.9" fill="none" opacity="0.17" stroke-linecap="round"/>
+<path d="M163,204 Q81,512 -2,582" stroke="#3A3350" stroke-width="2.3" fill="none" opacity="0.09" stroke-linecap="round"/>
+<path d="M59,976 Q209,886 308,1013" stroke="#3A3350" stroke-width="3.7" fill="none" opacity="0.21" stroke-linecap="round"/>
+<path d="M366,1187 Q615,1252 822,1246" stroke="#3A3350" stroke-width="2.4" fill="none" opacity="0.11" stroke-linecap="round"/>
+<path d="M789,195 Q556,415 704,402" stroke="#3A3350" stroke-width="3.6" fill="none" opacity="0.09" stroke-linecap="round"/>
+<path d="M232,348 Q189,111 -44,-6" stroke="#3A3350" stroke-width="3.7" fill="none" opacity="0.22" stroke-linecap="round"/>
+<rect x="30" y="40" width="410" height="550" rx="6" fill="none" stroke="#3A3350" stroke-width="2.5" opacity="0.55"/>
+<rect x="450" y="40" width="410" height="550" rx="6" fill="none" stroke="#3A3350" stroke-width="2.5" opacity="0.55"/>
+<rect x="30" y="600" width="410" height="550" rx="6" fill="none" stroke="#3A3350" stroke-width="2.5" opacity="0.55"/>
+<rect x="450" y="600" width="410" height="550" rx="6" fill="none" stroke="#3A3350" stroke-width="2.5" opacity="0.55"/>
+<text x="450.0" y="1182" text-anchor="middle" font-family="Manrope, sans-serif" font-size="13" fill="#3A3350" opacity="0.55">Ep.01 · Parte 2 · Pág. 1</text>
+</svg>

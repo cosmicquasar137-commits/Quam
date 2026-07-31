@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900">
+<rect width="900" height="900" fill="#E7E1F7"/>
+<path d="M881,411 Q999,538 845,310" stroke="#3A3350" stroke-width="3.0" fill="none" opacity="0.10" stroke-linecap="round"/>
+<path d="M344,801 Q545,595 319,445" stroke="#3A3350" stroke-width="3.6" fill="none" opacity="0.08" stroke-linecap="round"/>
+<path d="M203,97 Q2,109 -169,60" stroke="#3A3350" stroke-width="3.3" fill="none" opacity="0.18" stroke-linecap="round"/>
+<path d="M374,708 Q413,884 277,813" stroke="#3A3350" stroke-width="3.0" fill="none" opacity="0.21" stroke-linecap="round"/>
+<path d="M557,427 Q422,309 269,572" stroke="#3A3350" stroke-width="3.7" fill="none" opacity="0.21" stroke-linecap="round"/>
+<path d="M476,638 Q366,628 174,584" stroke="#3A3350" stroke-width="2.1" fill="none" opacity="0.09" stroke-linecap="round"/>
+<path d="M827,87 Q996,195 775,187" stroke="#3A3350" stroke-width="4.0" fill="none" opacity="0.22" stroke-linecap="round"/>
+<path d="M507,695 Q620,582 647,635" stroke="#3A3350" stroke-width="2.5" fill="none" opacity="0.19" stroke-linecap="round"/>
+<path d="M400,675 Q165,645 -81,724" stroke="#3A3350" stroke-width="3.7" fill="none" opacity="0.16" stroke-linecap="round"/>
+<path d="M509,560 Q363,499 405,578" stroke="#3A3350" stroke-width="2.5" fill="none" opacity="0.15" stroke-linecap="round"/>
+<path d="M298,499 Q393,406 493,594" stroke="#3A3350" stroke-width="2.8" fill="none" opacity="0.22" stroke-linecap="round"/>
+<path d="M279,828 Q107,754 278,501" stroke="#3A3350" stroke-width="3.0" fill="none" opacity="0.20" stroke-linecap="round"/>
+<path d="M850,614 Q766,523 837,289" stroke="#3A3350" stroke-width="1.6" fill="none" opacity="0.20" stroke-linecap="round"/>
+<path d="M564,147 Q526,33 725,-83" stroke="#3A3350" stroke-width="3.3" fill="none" opacity="0.18" stroke-linecap="round"/>
+<path d="M287,227 Q298,173 349,80" stroke="#3A3350" stroke-width="3.5" fill="none" opacity="0.14" stroke-linecap="round"/>
+<path d="M123,697 Q336,795 361,996" stroke="#3A3350" stroke-width="3.8" fill="none" opacity="0.08" stroke-linecap="round"/>
+<path d="M439,17 Q349,-122 328,-27" stroke="#3A3350" stroke-width="3.7" fill="none" opacity="0.12" stroke-linecap="round"/>
+<path d="M11,899 Q163,926 -46,685" stroke="#3A3350" stroke-width="3.8" fill="none" opacity="0.15" stroke-linecap="round"/>
+<path d="M774,705 Q910,870 776,733" stroke="#3A3350" stroke-width="2.6" fill="none" opacity="0.19" stroke-linecap="round"/>
+<path d="M715,682 Q758,669 593,759" stroke="#3A3350" stroke-width="3.1" fill="none" opacity="0.15" stroke-linecap="round"/>
+<path d="M654,881 Q894,669 779,730" stroke="#3A3350" stroke-width="3.2" fill="none" opacity="0.12" stroke-linecap="round"/>
+<path d="M838,415 Q981,173 862,-85" stroke="#3A3350" stroke-width="3.5" fill="none" opacity="0.15" stroke-linecap="round"/>
+<circle cx="450.0" cy="378.0" r="144.0" fill="none" stroke="#3A3350" stroke-width="4" opacity="0.85"/>
+<text x="450.0" y="630.0" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="600" font-size="63.00000000000001" fill="#3A3350">Fondo</text>
+<text x="450.0" y="702.0" text-anchor="middle" font-family="Manrope, sans-serif" font-size="28.8" fill="#3A3350" opacity="0.6">Ciudad</text>
+</svg>

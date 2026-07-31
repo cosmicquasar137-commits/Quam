@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200">
+<rect width="900" height="1200" fill="#FFFFFF"/>
+<path d="M427,789 Q517,532 253,441" stroke="#3A3350" stroke-width="2.2" fill="none" opacity="0.19" stroke-linecap="round"/>
+<path d="M622,722 Q653,838 461,795" stroke="#3A3350" stroke-width="1.9" fill="none" opacity="0.21" stroke-linecap="round"/>
+<path d="M53,983 Q-177,1117 -265,1049" stroke="#3A3350" stroke-width="3.6" fill="none" opacity="0.08" stroke-linecap="round"/>
+<path d="M55,1098 Q60,804 323,1125" stroke="#3A3350" stroke-width="1.8" fill="none" opacity="0.14" stroke-linecap="round"/>
+<path d="M122,375 Q187,133 293,-190" stroke="#3A3350" stroke-width="1.9" fill="none" opacity="0.19" stroke-linecap="round"/>
+<path d="M360,503 Q412,486 350,148" stroke="#3A3350" stroke-width="3.3" fill="none" opacity="0.22" stroke-linecap="round"/>
+<path d="M879,796 Q801,698 904,823" stroke="#3A3350" stroke-width="1.8" fill="none" opacity="0.11" stroke-linecap="round"/>
+<path d="M327,614 Q494,614 240,846" stroke="#3A3350" stroke-width="2.6" fill="none" opacity="0.15" stroke-linecap="round"/>
+<path d="M200,513 Q140,708 -75,744" stroke="#3A3350" stroke-width="1.9" fill="none" opacity="0.18" stroke-linecap="round"/>
+<path d="M33,332 Q-51,430 -293,401" stroke="#3A3350" stroke-width="2.0" fill="none" opacity="0.12" stroke-linecap="round"/>
+<path d="M429,1150 Q418,1479 239,1784" stroke="#3A3350" stroke-width="2.4" fill="none" opacity="0.11" stroke-linecap="round"/>
+<path d="M674,1094 Q407,928 553,814" stroke="#3A3350" stroke-width="2.1" fill="none" opacity="0.08" stroke-linecap="round"/>
+<path d="M36,743 Q297,1102 299,759" stroke="#3A3350" stroke-width="2.3" fill="none" opacity="0.19" stroke-linecap="round"/>
+<path d="M749,767 Q603,787 590,878" stroke="#3A3350" stroke-width="2.2" fill="none" opacity="0.21" stroke-linecap="round"/>
+<rect x="30" y="40" width="410" height="363" rx="6" fill="none" stroke="#3A3350" stroke-width="2.5" opacity="0.55"/>
+<rect x="450" y="40" width="410" height="363" rx="6" fill="none" stroke="#3A3350" stroke-width="2.5" opacity="0.55"/>
+<rect x="30" y="413" width="410" height="363" rx="6" fill="none" stroke="#3A3350" stroke-width="2.5" opacity="0.55"/>
+<rect x="450" y="413" width="410" height="363" rx="6" fill="none" stroke="#3A3350" stroke-width="2.5" opacity="0.55"/>
+<rect x="30" y="787" width="830" height="363" rx="6" fill="none" stroke="#3A3350" stroke-width="2.5" opacity="0.55"/>
+<text x="450.0" y="1182" text-anchor="middle" font-family="Manrope, sans-serif" font-size="13" fill="#3A3350" opacity="0.55">Ep.01 · Parte 1 · Pág. 2</text>
+</svg>

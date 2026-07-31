@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900">
+<rect width="900" height="900" fill="#FDF4E3"/>
+<path d="M131,409 Q277,520 403,485" stroke="#3A3350" stroke-width="3.5" fill="none" opacity="0.15" stroke-linecap="round"/>
+<path d="M72,410 Q-172,644 69,555" stroke="#3A3350" stroke-width="2.3" fill="none" opacity="0.19" stroke-linecap="round"/>
+<path d="M183,161 Q15,78 84,328" stroke="#3A3350" stroke-width="2.0" fill="none" opacity="0.21" stroke-linecap="round"/>
+<path d="M500,811 Q672,628 752,425" stroke="#3A3350" stroke-width="1.5" fill="none" opacity="0.14" stroke-linecap="round"/>
+<path d="M696,510 Q530,694 754,552" stroke="#3A3350" stroke-width="2.6" fill="none" opacity="0.17" stroke-linecap="round"/>
+<path d="M812,114 Q841,367 900,484" stroke="#3A3350" stroke-width="3.4" fill="none" opacity="0.15" stroke-linecap="round"/>
+<path d="M261,531 Q276,447 467,373" stroke="#3A3350" stroke-width="2.7" fill="none" opacity="0.19" stroke-linecap="round"/>
+<path d="M732,801 Q814,668 1002,889" stroke="#3A3350" stroke-width="3.3" fill="none" opacity="0.19" stroke-linecap="round"/>
+<path d="M462,444 Q507,254 602,449" stroke="#3A3350" stroke-width="1.9" fill="none" opacity="0.19" stroke-linecap="round"/>
+<path d="M636,109 Q393,160 241,58" stroke="#3A3350" stroke-width="3.1" fill="none" opacity="0.17" stroke-linecap="round"/>
+<path d="M674,511 Q584,248 376,82" stroke="#3A3350" stroke-width="2.8" fill="none" opacity="0.18" stroke-linecap="round"/>
+<path d="M188,351 Q424,297 539,361" stroke="#3A3350" stroke-width="3.1" fill="none" opacity="0.15" stroke-linecap="round"/>
+<path d="M491,631 Q308,792 509,548" stroke="#3A3350" stroke-width="2.0" fill="none" opacity="0.11" stroke-linecap="round"/>
+<path d="M85,126 Q161,-78 -73,163" stroke="#3A3350" stroke-width="2.5" fill="none" opacity="0.16" stroke-linecap="round"/>
+<path d="M427,309 Q402,144 445,10" stroke="#3A3350" stroke-width="1.9" fill="none" opacity="0.11" stroke-linecap="round"/>
+<path d="M371,837 Q424,1097 371,968" stroke="#3A3350" stroke-width="3.3" fill="none" opacity="0.11" stroke-linecap="round"/>
+<path d="M898,351 Q775,228 669,464" stroke="#3A3350" stroke-width="4.0" fill="none" opacity="0.16" stroke-linecap="round"/>
+<path d="M209,9 Q-18,-100 59,-32" stroke="#3A3350" stroke-width="3.6" fill="none" opacity="0.19" stroke-linecap="round"/>
+<path d="M317,606 Q287,730 117,987" stroke="#3A3350" stroke-width="1.6" fill="none" opacity="0.17" stroke-linecap="round"/>
+<path d="M317,721 Q125,932 -143,1059" stroke="#3A3350" stroke-width="3.3" fill="none" opacity="0.15" stroke-linecap="round"/>
+<path d="M157,344 Q128,189 -55,374" stroke="#3A3350" stroke-width="2.9" fill="none" opacity="0.12" stroke-linecap="round"/>
+<path d="M563,570 Q366,615 412,405" stroke="#3A3350" stroke-width="2.3" fill="none" opacity="0.20" stroke-linecap="round"/>
+<circle cx="450.0" cy="378.0" r="144.0" fill="none" stroke="#FF5C7A" stroke-width="4" opacity="0.85"/>
+<text x="450.0" y="630.0" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="600" font-size="63.00000000000001" fill="#3A3350">Boceto</text>
+<text x="450.0" y="702.0" text-anchor="middle" font-family="Manrope, sans-serif" font-size="28.8" fill="#3A3350" opacity="0.6">Heroína</text>
+</svg>

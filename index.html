@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nombre del Cómic — cómic online e ilustraciones</title>
+<meta name="description" content="Sitio oficial del cómic: lee los episodios y descubre el proceso creativo detrás de cada ilustración.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FF5C7A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Manrope:wght@400;500;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="container">
+    <a href="index.html" class="brand"><span class="brand-mark">✒︎</span>QUAM</a>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Inicio</a></li>
+      <li><a href="comic.html">Cómic de Quam</a></li>
+      <li><a href="illustrations.html">Ilustraciones</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <svg class="hero-blob" style="width:420px;height:420px;top:-140px;right:-120px;background:none;" viewBox="0 0 400 400"><path fill="#E7E1F7" d="M320,60 C380,120 400,220 340,290 C280,360 160,380 90,320 C20,260 10,140 80,80 C150,20 260,0 320,60Z"/></svg>
+  <svg class="hero-blob" style="width:300px;height:300px;bottom:-100px;left:-80px;background:none;" viewBox="0 0 400 400"><path fill="#DFF3EA" d="M320,60 C380,120 400,220 340,290 C280,360 160,380 90,320 C20,260 10,140 80,80 C150,20 260,0 320,60Z"/></svg>
+  <div class="container">
+    <div class="hero-inner">
+      <h1>No solo publico un comic: comparto el alma de cada trazo, viñeta a viñeta.</h1>
+      <p class="lead">¡Hola! Aquí Stella, aquí iré publicando cada avance del comic. ♥</p>
+      <div class="hero-actions">
+        <a href="comic.html" class="btn btn-primary">Leer el cómic</a>
+        <a href="illustrations.html" class="btn btn-ghost">Ver ilustraciones</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="lighttable">
+  <div class="container">
+    <div class="lighttable-head">
+      <h2>Lo último, en orden</h2>
+      <p>Páginas nuevas e ilustraciones del proceso</p>
+    </div>
+    <div id="recent-stage"></div>
+    <div class="carousel-nav">
+      <button class="carousel-arrow" id="carousel-prev" aria-label="Anterior">
+        <svg width="16" height="16" viewBox="0 0 16 16"><path d="M10 2L4 8l6 6" stroke="#3A3350" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="carousel-dots" id="carousel-dots"></div>
+      <button class="carousel-arrow" id="carousel-next" aria-label="Siguiente">
+        <svg width="16" height="16" viewBox="0 0 16 16"><path d="M6 2l6 6-6 6" stroke="#3A3350" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="split-wrap">
+  <div class="container">
+    <div class="split">
+      <a href="comic.html" class="split-card lav">
+        <span class="split-arrow" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 12L12 4M12 4H5M12 4V11" stroke="#3A3350" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="split-tag">Galería 01</span>
+        <h3>El cómic</h3>
+        <p>Todos los episodios, organizados por partes y en orden de lectura.</p>
+      </a>
+      <a href="illustrations.html" class="split-card min">
+        <span class="split-arrow" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 12L12 4M12 4H5M12 4V11" stroke="#3A3350" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="split-tag">Galería 02</span>
+        <h3>Catálogo de ilustraciones</h3>
+        <p>Bocetos, estudios y piezas sueltas que muestran el proceso creativo.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© <span data-year></span> Quam. Todos los derechos reservados.</p>
+    <ul class="footer-links">
+      <li><a href="comic.html">Cómic</a></li>
+      <li><a href="illustrations.html">Ilustraciones</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/carousel.js"></script>
+<script src="js/gallery.js"></script>
+<script>
+  (async function initHome() {
+    const [comicData, illusData] = await Promise.all([loadComicData(), loadIllustrationsData()]);
+    const recent = buildRecentItems(comicData, illusData, 8);
+    const stage = document.getElementById('recent-stage');
+    if (!recent.length) {
+      stage.innerHTML = '<div class="empty-state"><p>Todavía no hay publicaciones. ¡Vuelve pronto!</p></div>';
+      return;
+    }
+    const carousel = new Carousel3D(stage, recent, { autoplay: true, interval: 4200 });
+    carousel.attachControls({
+      prevBtn: document.getElementById('carousel-prev'),
+      nextBtn: document.getElementById('carousel-next'),
+      dotsEl: document.getElementById('carousel-dots')
+    });
+  })();
+</script>
+</body>
+</html>

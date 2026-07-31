@@ -1,0 +1,54 @@
+{
+  "episodes": [
+    {
+      "id": "ep02",
+      "number": 2,
+      "title": "La Grieta",
+      "cover": "images/comic/ep02/cover.svg",
+      "summary": "Algo se rompe entre los dos mundos, y ya no hay forma de volver atrás.",
+      "parts": [
+        {
+          "id": "ep02-p1",
+          "title": "Parte 1",
+          "date": "2026-07-22",
+          "pdf": null,
+          "pages": [
+            { "src": "images/comic/ep02/p1-page01.svg" },
+            { "src": "images/comic/ep02/p1-page02.svg" },
+            { "src": "images/comic/ep02/p1-page03.svg" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep01",
+      "number": 1,
+      "title": "El Comienzo",
+      "cover": "images/comic/ep01/cover.svg",
+      "summary": "Todo lo que vino después empezó con una carta que nunca debió llegar.",
+      "parts": [
+        {
+          "id": "ep01-p2",
+          "title": "Parte 2",
+          "date": "2026-06-05",
+          "pdf": null,
+          "pages": [
+            { "src": "images/comic/ep01/p2-page01.svg" },
+            { "src": "images/comic/ep01/p2-page02.svg" }
+          ]
+        },
+        {
+          "id": "ep01-p1",
+          "title": "Parte 1",
+          "date": "2026-05-10",
+          "pdf": null,
+          "pages": [
+            { "src": "images/comic/ep01/p1-page01.svg" },
+            { "src": "images/comic/ep01/p1-page02.svg" },
+            { "src": "images/comic/ep01/p1-page03.svg" }
+          ]
+        }
+      ]
+    }
+  ]
+}
